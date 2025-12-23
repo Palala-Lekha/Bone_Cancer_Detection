@@ -22,7 +22,7 @@ Early detection of bone tumors is critical for effective treatment. This project
 - OpenCV (cv2): For image processing and tumor segmentation.
 - Scikit-Learn: For dataset splitting and performance metrics.
 - Tkinter: For the desktop application interface.
-- eaborn & Matplotlib: For data visualization and training graphs.
+- seaborn & Matplotlib: For data visualization and training graphs.
 
 ## 📂 Project Structure
 
